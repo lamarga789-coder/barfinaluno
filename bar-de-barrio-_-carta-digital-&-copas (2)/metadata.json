@@ -1,0 +1,6 @@
+{
+  "name": "Bar de Barrio | Carta Digital & Copas",
+  "description": "Página web sencilla y efectiva para bar de copas y cervecería de barrio. Carta digital QR, WhatsApp directo, horarios y mapa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
